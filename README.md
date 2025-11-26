@@ -31,12 +31,3 @@ El desarrollo siguió un ciclo estricto de TDD (Rojo-Verde-Refactorizar). La sui
 * **Restricciones de Stock Finito:** Simula escenarios de escasez donde los billetes de alto valor se agotan, forzando al algoritmo a recalcular usando denominaciones menores.
 * **Indivisibilidad:** Asegura que el sistema rechace montos que no pueden formarse con las denominaciones disponibles (ej: solicitar $17.600 cuando la unidad mínima es $500).
 * **Encapsulamiento:** Verifica que los atributos sensibles (saldo total, conteo de billetes) estén protegidos del acceso externo directo.
-
-## Estructura del Proyecto
-
-.
-├── cajero.py        # Lógica de Dominio (Modelo)
-├── interfaz.py      # Capa de Presentación (Vista/Controlador Tkinter)
-├── test_cajero.py   # Suite de Pruebas Unitarias
-├── main.py          # Punto de entrada CLI (Consola)
-└── README.md        # Documentación Técnica
